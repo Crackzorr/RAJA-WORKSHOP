@@ -1,0 +1,5 @@
+{
+  "name": "Raja Workshop",
+  "description": "Professional Motorcycle & Auto Service Center specializing in Royal Enfield, FZ Yamaha, and Bajaj Auto.",
+  "requestFramePermissions": ["geolocation"]
+}
